@@ -4,7 +4,7 @@
 
 | If you are… | Start here | Try this |
 | --- | --- | --- |
-| A grower | [Read the issue worksheet](examples/issue.json) | Separate an observation from an interpretation. |
+| A grower | [Read the fictional field note](examples/worked-field-note.json) | Separate an observation from an interpretation. |
 | An editor | [Inspect the renderer](src/render.py) | See how a sourced Friday brief is assembled. |
 | A contributor | [Explore the project tree](docs/DIRECTORY.md) | Suggest one clearer sentence using fictional field notes. |
 
@@ -25,6 +25,7 @@ Take a fictional field note and underline the part another person could actually
 Python 3.10 or newer. The project uses the standard library.
 
 ```sh
+python3 src/render.py examples/worked-field-note.json
 python3 src/render.py examples/issue.json
 ```
 

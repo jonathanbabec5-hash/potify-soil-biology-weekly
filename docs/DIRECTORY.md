@@ -9,7 +9,8 @@ potify-soil-biology-weekly/
 │   ├── WHITEPAPER.md
 │   └── source.json
 ├── examples/
-│   └── issue.json
+│   ├── issue.json
+│   └── worked-field-note.json
 ├── src/
 │   └── render.py
 ├── tests/

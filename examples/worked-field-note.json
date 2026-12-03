@@ -1,0 +1,35 @@
+{
+  "title": "Fictional field note · Two beds after a shower",
+  "sections": [
+    {
+      "heading": "Field question",
+      "note": "Does the surface beneath leaf litter stay dark longer than the bare patch beside it?",
+      "source": null
+    },
+    {
+      "heading": "Dated observation",
+      "note": "In this invented notebook entry for 2026-04-10 at 09:00, the bare patch was pale. The neighboring patch beneath loose leaves was dark. Both were in shade when observed.",
+      "source": null
+    },
+    {
+      "heading": "Source and applicability",
+      "note": "The source is a fictional side-by-side visual field note. It includes one observation time and no moisture readings.",
+      "source": null
+    },
+    {
+      "heading": "Interpretation and uncertainty",
+      "note": "The litter may have slowed surface drying. The two patches may also have received different amounts of rain; color alone cannot distinguish those explanations.",
+      "source": null
+    },
+    {
+      "heading": "Next observation",
+      "note": "After the next shower, note the initial appearance of both patches, then revisit both at the same time the following morning. A dark bare patch beside a pale covered patch would challenge the first explanation.",
+      "source": null
+    },
+    {
+      "heading": "Reader question",
+      "note": "What would you record about shade and rainfall before comparing these patches again?",
+      "source": null
+    }
+  ]
+}
